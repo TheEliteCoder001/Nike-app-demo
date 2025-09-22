@@ -16,8 +16,7 @@ export default function MobileNav({ close }) {
             </p>
             <img
               className="w-6 group-hover:opacity-50 transition"
-              src="/icons/icons8-forward-50.png"
-            />
+              src="/icons/icons8-forward-50.png"/>
           </li>
 
           <li className="flex justify-between items-center group cursor-pointer">

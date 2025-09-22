@@ -1,13 +1,13 @@
 "use client";
 import { useState } from "react";
-import MobileNav from "../component/mobile-nav";
-import NewDropdown from "../component/nav-dropdowns/new";
-import MenDropdown from "../component/nav-dropdowns/men";
-import WomenDropdown from "../component/nav-dropdowns/women";
-import KidsDropdown from "../component/nav-dropdowns/kids";
-import JordanDropdown from "../component/nav-dropdowns/jordan";
-import SportDropdown from "../component/nav-dropdowns/sport";
-import ExpandSearchBar from "../component/search-bar";
+import MobileNav from "../MobileNav";
+import NewDropdown from "../nav-dropdowns/New";
+import MenDropdown from "../nav-dropdowns/Men";
+import WomenDropdown from "../nav-dropdowns/Women";
+import KidsDropdown from "../nav-dropdowns/Kids";
+import JordanDropdown from "../nav-dropdowns/Jordan";
+import SportDropdown from "../nav-dropdowns/Sport";
+import ExpandSearchBar from "../ExpandSearchBar";
 
 export default function UtilityNav() {
   const [displayNav, setDisplayNav] = useState(false);

@@ -48,7 +48,7 @@ export default function JordanDropdown() {
           </li>
 
           <li className="hover:text-black cursor-pointer">
-            <a href="#">Women's Jordan Training & Gym</a>
+            <a href="#">Womens Jordan Training & Gym</a>
           </li>
         </ul>
       </div>
